@@ -1,0 +1,591 @@
+[Skip to content](https://github.com/openai/parameter-golf/pull/1006#start-of-content)
+
+## Navigation Menu
+
+[Sign in](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fopenai%2Fparameter-golf%2Fpull%2F1006)
+- PlatformAI CODE CREATION[GitHub CopilotWrite better code with AI](https://github.com/features/copilot)[GitHub SparkBuild and deploy intelligent apps](https://github.com/features/spark)[GitHub ModelsManage and compare prompts](https://github.com/features/models)[MCP RegistryNewIntegrate external tools](https://github.com/mcp)DEVELOPER WORKFLOWS[ActionsAutomate any workflow](https://github.com/features/actions)[CodespacesInstant dev environments](https://github.com/features/codespaces)[IssuesPlan and track work](https://github.com/features/issues)[Code ReviewManage code changes](https://github.com/features/code-review)APPLICATION SECURITY[GitHub Advanced SecurityFind and fix vulnerabilities](https://github.com/security/advanced-security)[Code securitySecure your code as you build](https://github.com/security/advanced-security/code-security)[Secret protectionStop leaks before they start](https://github.com/security/advanced-security/secret-protection)EXPLORE[Why GitHub](https://github.com/why-github)[Documentation](https://docs.github.com)[Blog](https://github.blog)[Changelog](https://github.blog/changelog)[Marketplace](https://github.com/marketplace)[View all features](https://github.com/features)
+- AI CODE CREATION[GitHub CopilotWrite better code with AI](https://github.com/features/copilot)[GitHub SparkBuild and deploy intelligent apps](https://github.com/features/spark)[GitHub ModelsManage and compare prompts](https://github.com/features/models)[MCP RegistryNewIntegrate external tools](https://github.com/mcp)
+- [GitHub CopilotWrite better code with AI](https://github.com/features/copilot)
+- [GitHub SparkBuild and deploy intelligent apps](https://github.com/features/spark)
+- [GitHub ModelsManage and compare prompts](https://github.com/features/models)
+- [MCP RegistryNewIntegrate external tools](https://github.com/mcp)
+- DEVELOPER WORKFLOWS[ActionsAutomate any workflow](https://github.com/features/actions)[CodespacesInstant dev environments](https://github.com/features/codespaces)[IssuesPlan and track work](https://github.com/features/issues)[Code ReviewManage code changes](https://github.com/features/code-review)
+- [ActionsAutomate any workflow](https://github.com/features/actions)
+- [CodespacesInstant dev environments](https://github.com/features/codespaces)
+- [IssuesPlan and track work](https://github.com/features/issues)
+- [Code ReviewManage code changes](https://github.com/features/code-review)
+- APPLICATION SECURITY[GitHub Advanced SecurityFind and fix vulnerabilities](https://github.com/security/advanced-security)[Code securitySecure your code as you build](https://github.com/security/advanced-security/code-security)[Secret protectionStop leaks before they start](https://github.com/security/advanced-security/secret-protection)
+- [GitHub Advanced SecurityFind and fix vulnerabilities](https://github.com/security/advanced-security)
+- [Code securitySecure your code as you build](https://github.com/security/advanced-security/code-security)
+- [Secret protectionStop leaks before they start](https://github.com/security/advanced-security/secret-protection)
+- EXPLORE[Why GitHub](https://github.com/why-github)[Documentation](https://docs.github.com)[Blog](https://github.blog)[Changelog](https://github.blog/changelog)[Marketplace](https://github.com/marketplace)
+- [Why GitHub](https://github.com/why-github)
+- [Documentation](https://docs.github.com)
+- [Blog](https://github.blog)
+- [Changelog](https://github.blog/changelog)
+- [Marketplace](https://github.com/marketplace)
+
+## Navigation Menu
+
+- SolutionsBY COMPANY SIZE[Enterprises](https://github.com/enterprise)[Small and medium teams](https://github.com/team)[Startups](https://github.com/enterprise/startups)[Nonprofits](https://github.com/solutions/industry/nonprofits)BY USE CASE[App Modernization](https://github.com/solutions/use-case/app-modernization)[DevSecOps](https://github.com/solutions/use-case/devsecops)[DevOps](https://github.com/solutions/use-case/devops)[CI/CD](https://github.com/solutions/use-case/ci-cd)[View all use cases](https://github.com/solutions/use-case)BY INDUSTRY[Healthcare](https://github.com/solutions/industry/healthcare)[Financial services](https://github.com/solutions/industry/financial-services)[Manufacturing](https://github.com/solutions/industry/manufacturing)[Government](https://github.com/solutions/industry/government)[View all industries](https://github.com/solutions/industry)[View all solutions](https://github.com/solutions)
+- BY COMPANY SIZE[Enterprises](https://github.com/enterprise)[Small and medium teams](https://github.com/team)[Startups](https://github.com/enterprise/startups)[Nonprofits](https://github.com/solutions/industry/nonprofits)
+- [Enterprises](https://github.com/enterprise)
+- [Small and medium teams](https://github.com/team)
+- [Startups](https://github.com/enterprise/startups)
+- [Nonprofits](https://github.com/solutions/industry/nonprofits)
+- BY USE CASE[App Modernization](https://github.com/solutions/use-case/app-modernization)[DevSecOps](https://github.com/solutions/use-case/devsecops)[DevOps](https://github.com/solutions/use-case/devops)[CI/CD](https://github.com/solutions/use-case/ci-cd)[View all use cases](https://github.com/solutions/use-case)
+- [App Modernization](https://github.com/solutions/use-case/app-modernization)
+- [DevSecOps](https://github.com/solutions/use-case/devsecops)
+- [DevOps](https://github.com/solutions/use-case/devops)
+- [CI/CD](https://github.com/solutions/use-case/ci-cd)
+- [View all use cases](https://github.com/solutions/use-case)
+- BY INDUSTRY[Healthcare](https://github.com/solutions/industry/healthcare)[Financial services](https://github.com/solutions/industry/financial-services)[Manufacturing](https://github.com/solutions/industry/manufacturing)[Government](https://github.com/solutions/industry/government)[View all industries](https://github.com/solutions/industry)
+- [Healthcare](https://github.com/solutions/industry/healthcare)
+- [Financial services](https://github.com/solutions/industry/financial-services)
+- [Manufacturing](https://github.com/solutions/industry/manufacturing)
+- [Government](https://github.com/solutions/industry/government)
+- [View all industries](https://github.com/solutions/industry)
+- ResourcesEXPLORE BY TOPIC[AI](https://github.com/resources/articles?topic=ai)[Software Development](https://github.com/resources/articles?topic=software-development)[DevOps](https://github.com/resources/articles?topic=devops)[Security](https://github.com/resources/articles?topic=security)[View all topics](https://github.com/resources/articles)EXPLORE BY TYPE[Customer stories](https://github.com/customer-stories)[Events & webinars](https://github.com/resources/events)[Ebooks & reports](https://github.com/resources/whitepapers)[Business insights](https://github.com/solutions/executive-insights)[GitHub Skills](https://skills.github.com)SUPPORT & SERVICES[Documentation](https://docs.github.com)[Customer support](https://support.github.com)[Community forum](https://github.com/orgs/community/discussions)[Trust center](https://github.com/trust-center)[Partners](https://github.com/partners)[View all resources](https://github.com/resources)
+- EXPLORE BY TOPIC[AI](https://github.com/resources/articles?topic=ai)[Software Development](https://github.com/resources/articles?topic=software-development)[DevOps](https://github.com/resources/articles?topic=devops)[Security](https://github.com/resources/articles?topic=security)[View all topics](https://github.com/resources/articles)
+- [AI](https://github.com/resources/articles?topic=ai)
+- [Software Development](https://github.com/resources/articles?topic=software-development)
+- [DevOps](https://github.com/resources/articles?topic=devops)
+- [Security](https://github.com/resources/articles?topic=security)
+- [View all topics](https://github.com/resources/articles)
+
+## Navigation Menu
+
+- EXPLORE BY TYPE[Customer stories](https://github.com/customer-stories)[Events & webinars](https://github.com/resources/events)[Ebooks & reports](https://github.com/resources/whitepapers)[Business insights](https://github.com/solutions/executive-insights)[GitHub Skills](https://skills.github.com)
+- [Customer stories](https://github.com/customer-stories)
+- [Events & webinars](https://github.com/resources/events)
+- [Ebooks & reports](https://github.com/resources/whitepapers)
+- [Business insights](https://github.com/solutions/executive-insights)
+- [GitHub Skills](https://skills.github.com)
+- SUPPORT & SERVICES[Documentation](https://docs.github.com)[Customer support](https://support.github.com)[Community forum](https://github.com/orgs/community/discussions)[Trust center](https://github.com/trust-center)[Partners](https://github.com/partners)
+- [Documentation](https://docs.github.com)
+- [Customer support](https://support.github.com)
+- [Community forum](https://github.com/orgs/community/discussions)
+- [Trust center](https://github.com/trust-center)
+- [Partners](https://github.com/partners)
+- Open SourceCOMMUNITY[GitHub SponsorsFund open source developers](https://github.com/sponsors)PROGRAMS[Security Lab](https://securitylab.github.com)[Maintainer Community](https://maintainers.github.com)[Accelerator](https://github.com/accelerator)[GitHub Stars](https://stars.github.com)[Archive Program](https://archiveprogram.github.com)REPOSITORIES[Topics](https://github.com/topics)[Trending](https://github.com/trending)[Collections](https://github.com/collections)
+- COMMUNITY[GitHub SponsorsFund open source developers](https://github.com/sponsors)
+- [GitHub SponsorsFund open source developers](https://github.com/sponsors)
+- PROGRAMS[Security Lab](https://securitylab.github.com)[Maintainer Community](https://maintainers.github.com)[Accelerator](https://github.com/accelerator)[GitHub Stars](https://stars.github.com)[Archive Program](https://archiveprogram.github.com)
+- [Security Lab](https://securitylab.github.com)
+- [Maintainer Community](https://maintainers.github.com)
+- [Accelerator](https://github.com/accelerator)
+- [GitHub Stars](https://stars.github.com)
+- [Archive Program](https://archiveprogram.github.com)
+- REPOSITORIES[Topics](https://github.com/topics)[Trending](https://github.com/trending)[Collections](https://github.com/collections)
+- [Topics](https://github.com/topics)
+- [Trending](https://github.com/trending)
+- [Collections](https://github.com/collections)
+- EnterpriseENTERPRISE SOLUTIONS[Enterprise platformAI-powered developer platform](https://github.com/enterprise)AVAILABLE ADD-ONS[GitHub Advanced SecurityEnterprise-grade security features](https://github.com/security/advanced-security)[Copilot for BusinessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)[Premium SupportEnterprise-grade 24/7 support](https://github.com/premium-support)
+- ENTERPRISE SOLUTIONS[Enterprise platformAI-powered developer platform](https://github.com/enterprise)
+- [Enterprise platformAI-powered developer platform](https://github.com/enterprise)
+- AVAILABLE ADD-ONS[GitHub Advanced SecurityEnterprise-grade security features](https://github.com/security/advanced-security)[Copilot for BusinessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)[Premium SupportEnterprise-grade 24/7 support](https://github.com/premium-support)
+- [GitHub Advanced SecurityEnterprise-grade security features](https://github.com/security/advanced-security)
+- [Copilot for BusinessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+- [Premium SupportEnterprise-grade 24/7 support](https://github.com/premium-support)
+- [Pricing](https://github.com/pricing)
+- AI CODE CREATION[GitHub CopilotWrite better code with AI](https://github.com/features/copilot)[GitHub SparkBuild and deploy intelligent apps](https://github.com/features/spark)[GitHub ModelsManage and compare prompts](https://github.com/features/models)[MCP RegistryNewIntegrate external tools](https://github.com/mcp)
+- [GitHub CopilotWrite better code with AI](https://github.com/features/copilot)
+- [GitHub SparkBuild and deploy intelligent apps](https://github.com/features/spark)
+- [GitHub ModelsManage and compare prompts](https://github.com/features/models)
+- [MCP RegistryNewIntegrate external tools](https://github.com/mcp)
+
+## Navigation Menu
+
+- DEVELOPER WORKFLOWS[ActionsAutomate any workflow](https://github.com/features/actions)[CodespacesInstant dev environments](https://github.com/features/codespaces)[IssuesPlan and track work](https://github.com/features/issues)[Code ReviewManage code changes](https://github.com/features/code-review)
+- [ActionsAutomate any workflow](https://github.com/features/actions)
+- [CodespacesInstant dev environments](https://github.com/features/codespaces)
+- [IssuesPlan and track work](https://github.com/features/issues)
+- [Code ReviewManage code changes](https://github.com/features/code-review)
+- APPLICATION SECURITY[GitHub Advanced SecurityFind and fix vulnerabilities](https://github.com/security/advanced-security)[Code securitySecure your code as you build](https://github.com/security/advanced-security/code-security)[Secret protectionStop leaks before they start](https://github.com/security/advanced-security/secret-protection)
+- [GitHub Advanced SecurityFind and fix vulnerabilities](https://github.com/security/advanced-security)
+- [Code securitySecure your code as you build](https://github.com/security/advanced-security/code-security)
+- [Secret protectionStop leaks before they start](https://github.com/security/advanced-security/secret-protection)
+- EXPLORE[Why GitHub](https://github.com/why-github)[Documentation](https://docs.github.com)[Blog](https://github.blog)[Changelog](https://github.blog/changelog)[Marketplace](https://github.com/marketplace)
+- [Why GitHub](https://github.com/why-github)
+- [Documentation](https://docs.github.com)
+- [Blog](https://github.blog)
+- [Changelog](https://github.blog/changelog)
+- [Marketplace](https://github.com/marketplace)
+- [GitHub CopilotWrite better code with AI](https://github.com/features/copilot)
+- [GitHub SparkBuild and deploy intelligent apps](https://github.com/features/spark)
+- [GitHub ModelsManage and compare prompts](https://github.com/features/models)
+- [MCP RegistryNewIntegrate external tools](https://github.com/mcp)
+[GitHub CopilotWrite better code with AI](https://github.com/features/copilot)
+[GitHub SparkBuild and deploy intelligent apps](https://github.com/features/spark)
+[GitHub ModelsManage and compare prompts](https://github.com/features/models)
+[MCP RegistryNewIntegrate external tools](https://github.com/mcp)
+- [ActionsAutomate any workflow](https://github.com/features/actions)
+- [CodespacesInstant dev environments](https://github.com/features/codespaces)
+- [IssuesPlan and track work](https://github.com/features/issues)
+- [Code ReviewManage code changes](https://github.com/features/code-review)
+[ActionsAutomate any workflow](https://github.com/features/actions)
+[CodespacesInstant dev environments](https://github.com/features/codespaces)
+[IssuesPlan and track work](https://github.com/features/issues)
+[Code ReviewManage code changes](https://github.com/features/code-review)
+- [GitHub Advanced SecurityFind and fix vulnerabilities](https://github.com/security/advanced-security)
+- [Code securitySecure your code as you build](https://github.com/security/advanced-security/code-security)
+- [Secret protectionStop leaks before they start](https://github.com/security/advanced-security/secret-protection)
+[GitHub Advanced SecurityFind and fix vulnerabilities](https://github.com/security/advanced-security)
+[Code securitySecure your code as you build](https://github.com/security/advanced-security/code-security)
+[Secret protectionStop leaks before they start](https://github.com/security/advanced-security/secret-protection)
+- [Why GitHub](https://github.com/why-github)
+- [Documentation](https://docs.github.com)
+- [Blog](https://github.blog)
+- [Changelog](https://github.blog/changelog)
+- [Marketplace](https://github.com/marketplace)
+[Why GitHub](https://github.com/why-github)
+[Documentation](https://docs.github.com)
+[Blog](https://github.blog)
+[Changelog](https://github.blog/changelog)
+[Marketplace](https://github.com/marketplace)
+[View all features](https://github.com/features)
+- BY COMPANY SIZE[Enterprises](https://github.com/enterprise)[Small and medium teams](https://github.com/team)[Startups](https://github.com/enterprise/startups)[Nonprofits](https://github.com/solutions/industry/nonprofits)
+- [Enterprises](https://github.com/enterprise)
+- [Small and medium teams](https://github.com/team)
+- [Startups](https://github.com/enterprise/startups)
+- [Nonprofits](https://github.com/solutions/industry/nonprofits)
+
+## Navigation Menu
+
+- BY USE CASE[App Modernization](https://github.com/solutions/use-case/app-modernization)[DevSecOps](https://github.com/solutions/use-case/devsecops)[DevOps](https://github.com/solutions/use-case/devops)[CI/CD](https://github.com/solutions/use-case/ci-cd)[View all use cases](https://github.com/solutions/use-case)
+- [App Modernization](https://github.com/solutions/use-case/app-modernization)
+- [DevSecOps](https://github.com/solutions/use-case/devsecops)
+- [DevOps](https://github.com/solutions/use-case/devops)
+- [CI/CD](https://github.com/solutions/use-case/ci-cd)
+- [View all use cases](https://github.com/solutions/use-case)
+- BY INDUSTRY[Healthcare](https://github.com/solutions/industry/healthcare)[Financial services](https://github.com/solutions/industry/financial-services)[Manufacturing](https://github.com/solutions/industry/manufacturing)[Government](https://github.com/solutions/industry/government)[View all industries](https://github.com/solutions/industry)
+- [Healthcare](https://github.com/solutions/industry/healthcare)
+- [Financial services](https://github.com/solutions/industry/financial-services)
+- [Manufacturing](https://github.com/solutions/industry/manufacturing)
+- [Government](https://github.com/solutions/industry/government)
+- [View all industries](https://github.com/solutions/industry)
+- [Enterprises](https://github.com/enterprise)
+- [Small and medium teams](https://github.com/team)
+- [Startups](https://github.com/enterprise/startups)
+- [Nonprofits](https://github.com/solutions/industry/nonprofits)
+[Enterprises](https://github.com/enterprise)
+[Small and medium teams](https://github.com/team)
+[Startups](https://github.com/enterprise/startups)
+[Nonprofits](https://github.com/solutions/industry/nonprofits)
+- [App Modernization](https://github.com/solutions/use-case/app-modernization)
+- [DevSecOps](https://github.com/solutions/use-case/devsecops)
+- [DevOps](https://github.com/solutions/use-case/devops)
+- [CI/CD](https://github.com/solutions/use-case/ci-cd)
+- [View all use cases](https://github.com/solutions/use-case)
+[App Modernization](https://github.com/solutions/use-case/app-modernization)
+[DevSecOps](https://github.com/solutions/use-case/devsecops)
+[DevOps](https://github.com/solutions/use-case/devops)
+[CI/CD](https://github.com/solutions/use-case/ci-cd)
+[View all use cases](https://github.com/solutions/use-case)
+- [Healthcare](https://github.com/solutions/industry/healthcare)
+- [Financial services](https://github.com/solutions/industry/financial-services)
+- [Manufacturing](https://github.com/solutions/industry/manufacturing)
+- [Government](https://github.com/solutions/industry/government)
+- [View all industries](https://github.com/solutions/industry)
+[Healthcare](https://github.com/solutions/industry/healthcare)
+[Financial services](https://github.com/solutions/industry/financial-services)
+[Manufacturing](https://github.com/solutions/industry/manufacturing)
+[Government](https://github.com/solutions/industry/government)
+[View all industries](https://github.com/solutions/industry)
+[View all solutions](https://github.com/solutions)
+- EXPLORE BY TOPIC[AI](https://github.com/resources/articles?topic=ai)[Software Development](https://github.com/resources/articles?topic=software-development)[DevOps](https://github.com/resources/articles?topic=devops)[Security](https://github.com/resources/articles?topic=security)[View all topics](https://github.com/resources/articles)
+- [AI](https://github.com/resources/articles?topic=ai)
+- [Software Development](https://github.com/resources/articles?topic=software-development)
+- [DevOps](https://github.com/resources/articles?topic=devops)
+- [Security](https://github.com/resources/articles?topic=security)
+- [View all topics](https://github.com/resources/articles)
+- EXPLORE BY TYPE[Customer stories](https://github.com/customer-stories)[Events & webinars](https://github.com/resources/events)[Ebooks & reports](https://github.com/resources/whitepapers)[Business insights](https://github.com/solutions/executive-insights)[GitHub Skills](https://skills.github.com)
+- [Customer stories](https://github.com/customer-stories)
+- [Events & webinars](https://github.com/resources/events)
+- [Ebooks & reports](https://github.com/resources/whitepapers)
+- [Business insights](https://github.com/solutions/executive-insights)
+- [GitHub Skills](https://skills.github.com)
+
+## Navigation Menu
+
+- SUPPORT & SERVICES[Documentation](https://docs.github.com)[Customer support](https://support.github.com)[Community forum](https://github.com/orgs/community/discussions)[Trust center](https://github.com/trust-center)[Partners](https://github.com/partners)
+- [Documentation](https://docs.github.com)
+- [Customer support](https://support.github.com)
+- [Community forum](https://github.com/orgs/community/discussions)
+- [Trust center](https://github.com/trust-center)
+- [Partners](https://github.com/partners)
+- [AI](https://github.com/resources/articles?topic=ai)
+- [Software Development](https://github.com/resources/articles?topic=software-development)
+- [DevOps](https://github.com/resources/articles?topic=devops)
+- [Security](https://github.com/resources/articles?topic=security)
+- [View all topics](https://github.com/resources/articles)
+[AI](https://github.com/resources/articles?topic=ai)
+[Software Development](https://github.com/resources/articles?topic=software-development)
+[DevOps](https://github.com/resources/articles?topic=devops)
+[Security](https://github.com/resources/articles?topic=security)
+[View all topics](https://github.com/resources/articles)
+- [Customer stories](https://github.com/customer-stories)
+- [Events & webinars](https://github.com/resources/events)
+- [Ebooks & reports](https://github.com/resources/whitepapers)
+- [Business insights](https://github.com/solutions/executive-insights)
+- [GitHub Skills](https://skills.github.com)
+[Customer stories](https://github.com/customer-stories)
+[Events & webinars](https://github.com/resources/events)
+[Ebooks & reports](https://github.com/resources/whitepapers)
+[Business insights](https://github.com/solutions/executive-insights)
+[GitHub Skills](https://skills.github.com)
+- [Documentation](https://docs.github.com)
+- [Customer support](https://support.github.com)
+- [Community forum](https://github.com/orgs/community/discussions)
+- [Trust center](https://github.com/trust-center)
+- [Partners](https://github.com/partners)
+[Documentation](https://docs.github.com)
+[Customer support](https://support.github.com)
+[Community forum](https://github.com/orgs/community/discussions)
+[Trust center](https://github.com/trust-center)
+[Partners](https://github.com/partners)
+[View all resources](https://github.com/resources)
+- COMMUNITY[GitHub SponsorsFund open source developers](https://github.com/sponsors)
+- [GitHub SponsorsFund open source developers](https://github.com/sponsors)
+- PROGRAMS[Security Lab](https://securitylab.github.com)[Maintainer Community](https://maintainers.github.com)[Accelerator](https://github.com/accelerator)[GitHub Stars](https://stars.github.com)[Archive Program](https://archiveprogram.github.com)
+- [Security Lab](https://securitylab.github.com)
+- [Maintainer Community](https://maintainers.github.com)
+- [Accelerator](https://github.com/accelerator)
+- [GitHub Stars](https://stars.github.com)
+- [Archive Program](https://archiveprogram.github.com)
+- REPOSITORIES[Topics](https://github.com/topics)[Trending](https://github.com/trending)[Collections](https://github.com/collections)
+- [Topics](https://github.com/topics)
+- [Trending](https://github.com/trending)
+- [Collections](https://github.com/collections)
+- [GitHub SponsorsFund open source developers](https://github.com/sponsors)
+[GitHub SponsorsFund open source developers](https://github.com/sponsors)
+- [Security Lab](https://securitylab.github.com)
+- [Maintainer Community](https://maintainers.github.com)
+- [Accelerator](https://github.com/accelerator)
+- [GitHub Stars](https://stars.github.com)
+- [Archive Program](https://archiveprogram.github.com)
+[Security Lab](https://securitylab.github.com)
+[Maintainer Community](https://maintainers.github.com)
+[Accelerator](https://github.com/accelerator)
+[GitHub Stars](https://stars.github.com)
+[Archive Program](https://archiveprogram.github.com)
+- [Topics](https://github.com/topics)
+- [Trending](https://github.com/trending)
+- [Collections](https://github.com/collections)
+[Topics](https://github.com/topics)
+[Trending](https://github.com/trending)
+[Collections](https://github.com/collections)
+- ENTERPRISE SOLUTIONS[Enterprise platformAI-powered developer platform](https://github.com/enterprise)
+- [Enterprise platformAI-powered developer platform](https://github.com/enterprise)
+
+## Navigation Menu
+
+- AVAILABLE ADD-ONS[GitHub Advanced SecurityEnterprise-grade security features](https://github.com/security/advanced-security)[Copilot for BusinessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)[Premium SupportEnterprise-grade 24/7 support](https://github.com/premium-support)
+- [GitHub Advanced SecurityEnterprise-grade security features](https://github.com/security/advanced-security)
+- [Copilot for BusinessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+- [Premium SupportEnterprise-grade 24/7 support](https://github.com/premium-support)
+- [Enterprise platformAI-powered developer platform](https://github.com/enterprise)
+[Enterprise platformAI-powered developer platform](https://github.com/enterprise)
+- [GitHub Advanced SecurityEnterprise-grade security features](https://github.com/security/advanced-security)
+- [Copilot for BusinessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+- [Premium SupportEnterprise-grade 24/7 support](https://github.com/premium-support)
+[GitHub Advanced SecurityEnterprise-grade security features](https://github.com/security/advanced-security)
+[Copilot for BusinessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+[Premium SupportEnterprise-grade 24/7 support](https://github.com/premium-support)
+[Pricing](https://github.com/pricing)
+
+# Search code, repositories, users, issues, pull requests...
+[Search syntax tips](https://docs.github.com/search-github/github-code-search/understanding-github-code-search-syntax)
+
+# Provide feedback
+We read every piece of feedback, and take your input very seriously.
+
+## Use saved searches to filter your results more quickly
+
+To see all available qualifiers, see our [documentation](https://docs.github.com/search-github/github-code-search/understanding-github-code-search-syntax).
+[Sign in](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fopenai%2Fparameter-golf%2Fpull%2F1006)
+[Sign up](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E%2Fvoltron%2Fpull_requests_fragments%2Fpull_request_layout&source=header-repo&source_repo=openai%2Fparameter-golf)
+[Reload](https://github.com/openai/parameter-golf/pull/1006)
+[Reload](https://github.com/openai/parameter-golf/pull/1006)
+[Reload](https://github.com/openai/parameter-golf/pull/1006)
+[openai](https://github.com/openai)
+[parameter-golf](https://github.com/openai/parameter-golf)
+- 
+            [Notifications](https://github.com/login?return_to=%2Fopenai%2Fparameter-golf)    You must be signed in to change notification settings
+
+
+- 
+          [Fork
+    2.7k](https://github.com/login?return_to=%2Fopenai%2Fparameter-golf)
+
+- 
+
+        [Star
+          4.4k](https://github.com/login?return_to=%2Fopenai%2Fparameter-golf)
+
+[Notifications](https://github.com/login?return_to=%2Fopenai%2Fparameter-golf)
+[Fork
+    2.7k](https://github.com/login?return_to=%2Fopenai%2Fparameter-golf)
+[Star
+          4.4k](https://github.com/login?return_to=%2Fopenai%2Fparameter-golf)
+- 
+  [Code](https://github.com/openai/parameter-golf)
+- 
+  [Issues
+          25](https://github.com/openai/parameter-golf/issues)
+- 
+  [Pull requests
+          659](https://github.com/openai/parameter-golf/pulls)
+- 
+  [Discussions](https://github.com/openai/parameter-golf/discussions)
+- 
+  [Actions](https://github.com/openai/parameter-golf/actions)
+- 
+  [Projects](https://github.com/openai/parameter-golf/projects)
+- 
+  [Security
+          0](https://github.com/openai/parameter-golf/security)
+- 
+  [Insights](https://github.com/openai/parameter-golf/pulse)
+[Code](https://github.com/openai/parameter-golf)
+[Issues
+          25](https://github.com/openai/parameter-golf/issues)
+[Pull requests
+          659](https://github.com/openai/parameter-golf/pulls)
+[Discussions](https://github.com/openai/parameter-golf/discussions)
+[Actions](https://github.com/openai/parameter-golf/actions)
+[Projects](https://github.com/openai/parameter-golf/projects)
+[Security
+          0](https://github.com/openai/parameter-golf/security)
+[Insights](https://github.com/openai/parameter-golf/pulse)
+- 
+
+
+    [Code](https://github.com/openai/parameter-golf)
+
+
+- 
+
+
+    [Issues](https://github.com/openai/parameter-golf/issues)
+
+
+- 
+
+
+    [Pull requests](https://github.com/openai/parameter-golf/pulls)
+
+
+- 
+
+
+    [Discussions](https://github.com/openai/parameter-golf/discussions)
+
+
+- 
+
+
+    [Actions](https://github.com/openai/parameter-golf/actions)
+
+
+- 
+
+
+    [Projects](https://github.com/openai/parameter-golf/projects)
+
+
+- 
+
+
+    [Security](https://github.com/openai/parameter-golf/security)
+
+
+- 
+
+
+    [Insights](https://github.com/openai/parameter-golf/pulse)
+
+
+[Code](https://github.com/openai/parameter-golf)
+[Issues](https://github.com/openai/parameter-golf/issues)
+[Pull requests](https://github.com/openai/parameter-golf/pulls)
+[Discussions](https://github.com/openai/parameter-golf/discussions)
+[Actions](https://github.com/openai/parameter-golf/actions)
+[Projects](https://github.com/openai/parameter-golf/projects)
+[Security](https://github.com/openai/parameter-golf/security)
+[Insights](https://github.com/openai/parameter-golf/pulse)
+
+# 1.1085 BPB: JEPA + AdamW TTT + Full GPTQ + FA3 + LZMA#1006
+
+[NewyorkDev](https://github.com/NewyorkDev)
+[openai:main](https://github.com/openai/parameter-golf/tree/main)
+[NewyorkDev:submission/jepa-adamw-ttt-1.1085](https://github.com/NewyorkDev/parameter-golf/tree/submission/jepa-adamw-ttt-1.1085)
+[Conversation](https://github.com/openai/parameter-golf/pull/1006)
+[Commits1 (1)](https://github.com/openai/parameter-golf/pull/1006/commits)
+[Checks](https://github.com/openai/parameter-golf/pull/1006/checks)
+[Files changed](https://github.com/openai/parameter-golf/pull/1006/files)
+
+## [1.1085 BPB: JEPA + AdamW TTT + Full GPTQ + FA3 + LZMA](https://github.com/openai/parameter-golf/pull/1006#top)#1006[NewyorkDev](https://github.com/NewyorkDev) wants to merge 1 commit into[openai:main](https://github.com/openai/parameter-golf/tree/main)openai/parameter-golf:mainfrom [NewyorkDev:submission/jepa-adamw-ttt-1.1085](https://github.com/NewyorkDev/parameter-golf/tree/submission/jepa-adamw-ttt-1.1085)NewyorkDev/parameter-golf:submission/jepa-adamw-ttt-1.1085Copy head branch name to clipboard
+
+[1.1085 BPB: JEPA + AdamW TTT + Full GPTQ + FA3 + LZMA](https://github.com/openai/parameter-golf/pull/1006#top)
+[NewyorkDev](https://github.com/NewyorkDev)
+[openai:main](https://github.com/openai/parameter-golf/tree/main)
+[NewyorkDev:submission/jepa-adamw-ttt-1.1085](https://github.com/NewyorkDev/parameter-golf/tree/submission/jepa-adamw-ttt-1.1085)
+
+### [NewyorkDev](https://github.com/NewyorkDev) commented [Mar 28, 2026](https://github.com/openai/parameter-golf/pull/1006#issue-4157877490) • edited Loading Uh oh! There was an error while loading. [Please reload this page](https://github.com/openai/parameter-golf/pull/1006).
+[NewyorkDev](https://github.com/NewyorkDev)
+[Mar 28, 2026](https://github.com/openai/parameter-golf/pull/1006#issue-4157877490)
+
+### Uh oh!
+There was an error while loading. [Please reload this page](https://github.com/openai/parameter-golf/pull/1006).
+
+## Results
+15,977,978 bytes total (under 16,000,000 limit)
+
+## The Story
+This submission is the result of two weeks of independent, self-funded research by a solo developer with no institutional backing and no team — just determination, multiple AI assistants (Claude Code, OpenAI Codex, Google Gemini Deep Research), and a credit card that got declined twice.
+We received $25 in RunPod credits from the competition. That's it. Everything else — over $250 in total compute — came out of pocket.
+GPU providers across three continents:
+- Started on RunPod ($25 in credits — got cut off at $6 balance without notice, had to self-fund the rest)
+- Tested on Thunder Compute — API-based experiments
+- Landed on Vast.ai — rented servers from Iowa, Virginia, Slovenia, Czechia, France, Thailand, Japan, Argentina, Ukraine chasing the right price-performance balance
+- Final winning run: 8xH100 SXM in Iowa — PyTorch 2.10 + Flash-Attention 3
+We went through dozens of failed runs, dead-end experiments (SGD TTT doesn't work on CastedLinear — that cost us $10 to discover), and systematic debugging sessions before landing on the combination that worked.
+
+### 1. JEPA (Joint-Embedding Predictive Architecture)
+An auxiliary training signal inspired by Yann LeCun's vision for self-supervised learning, adapted for language modeling. Predicts future hidden states across multiple time horizons (1, 2, 4, 8 steps) in a learned latent space. Acts as a regularizer that teaches richer representations.
+
+### 2. AdamW Test-Time Training (Pre-Quantization)
+We discovered through systematic smoke testing that SGD-based TTT fails on CastedLinear architectures — every hyperparameter combination made BPB worse. The fix: AdamW with cosine decay, applied BEFORE quantization on the EMA-averaged model. GPTQ then quantizes the adapted weights. Most TTT implementations run post-quantization — ours runs pre-quantization on full-precision weights.
+
+### 3. Full Hessian GPTQ
+Not GPTQ-lite. Full Hessian-aware int6 quantization (Frantar et al., ICLR 2023) with 128-batch calibration. Each column's rounding error is compensated using the inverse Hessian. We were told this couldn't be done in the 10-minute budget. It takes 13 seconds.
+
+### 4. Flash-Attention 3
+Using Windreamer's community FA3 wheels. 92ms/step vs 107ms with SDPA — 15% faster training = 955 additional training steps in the same 600-second window.
+
+### 5. LZMA Compression
+Saves ~280KB vs zstd-22 — the difference between fitting and not fitting under 16MB after TTT weight adaptation.
+
+### 6. XSA on All 11 Layers
+Cross-Sequence Attention on every layer (not just last 4). Free -0.0016 BPB.
+
+## Architecture
+- 11L (5 encoder + 6 decoder, U-Net skips), 512d, 8H/4KV (GQA)
+- LeakyReLU(0.5)^2, BigramHash(2048), SmearGate, Partial RoPE (16d)
+- EMA weight averaging, JEPA auxiliary loss (weight=0.12)
+- 27.9M parameters, int6 GPTQ quantization, LZMA compression
+
+## Acknowledgments
+Built on the shoulders of this community: PR [#549](https://github.com/openai/parameter-golf/pull/549) (abaybektursun), PR [#414](https://github.com/openai/parameter-golf/pull/414) (signalrush), PR [#462](https://github.com/openai/parameter-golf/pull/462) (JoeProAI), and many others. Claude Code executed the engineering. Codex and Gemini provided deep research. Hundreds of dollars of personal funds were invested on top of the $25 in RunPod credits we received.
+If OpenAI is reading this: we'd love to keep pushing. More compute = more experiments = better science. This is our best attempt without further funding, but we believe there's more to discover. Consider this our application.
+Sorry, something went wrong.
+
+### Uh oh!
+There was an error while loading. [Please reload this page](https://github.com/openai/parameter-golf/pull/1006).
+
+```
+[Add JEPA + AdamW TTT + Full GPTQ + FA3 submission (1.1085 BPB)](https://github.com/openai/parameter-golf/pull/1006/commits/8ab5217009ea9e20f2f858f9aef5f0bd8c16c4c0)
+```
+
+[Add JEPA + AdamW TTT + Full GPTQ + FA3 submission (1.1085 BPB)](https://github.com/openai/parameter-golf/pull/1006/commits/8ab5217009ea9e20f2f858f9aef5f0bd8c16c4c0)
+
+```
+[8ab5217](https://github.com/openai/parameter-golf/pull/1006/commits/8ab5217009ea9e20f2f858f9aef5f0bd8c16c4c0)
+```
+
+[8ab5217](https://github.com/openai/parameter-golf/pull/1006/commits/8ab5217009ea9e20f2f858f9aef5f0bd8c16c4c0)
+
+```
+11L JEPA architecture with AdamW test-time training (pre-quantization), Full Hessian GPTQ int6, Flash-Attention 3, LZMA compression, XSA-all. 15,977,978 bytes total. Self-funded independent research. Co-Authored-By: Claude Opus 4.6 (1M context) <noreply@anthropic.com>
+```
+
+[eamon831](https://github.com/eamon831)
+[Mar 28, 2026](https://github.com/openai/parameter-golf/pull/1006#ref-commit-76cab36)
+
+```
+[Full session context dump — research findings, status, next steps](https://github.com/eamon831/parameter-golf/commit/76cab36096ab8b5c31b5ae50d39685b900701330)
+```
+
+[Full session context dump — research findings, status, next steps](https://github.com/eamon831/parameter-golf/commit/76cab36096ab8b5c31b5ae50d39685b900701330)
+
+```
+[76cab36](https://github.com/eamon831/parameter-golf/commit/76cab36096ab8b5c31b5ae50d39685b900701330)
+```
+
+[76cab36](https://github.com/eamon831/parameter-golf/commit/76cab36096ab8b5c31b5ae50d39685b900701330)
+
+```
+CLAUDE.md: Complete project state for cross-session continuity - Leaderboard intel (verified SOTA + unverified PRs [openai#1006](https://github.com/openai/parameter-golf/pull/1006), [openai#999](https://github.com/openai/parameter-golf/pull/999), [openai#831](https://github.com/openai/parameter-golf/pull/831)) - 8192 vocab analysis (doesn't fit — only 9,994 bytes headroom) - Three planned improvements with code status - Environment setup instructions (Mac MLX + RunPod H100) - Codebase layout and git remotes experiments.md: 4 planned experiments with commands + success criteria Co-Authored-By: Claude Opus 4.6 (1M context) <noreply@anthropic.com>
+```
+
+[openai#1006](https://github.com/openai/parameter-golf/pull/1006)
+[openai#999](https://github.com/openai/parameter-golf/pull/999)
+[openai#831](https://github.com/openai/parameter-golf/pull/831)
+
+### [immartian](https://github.com/immartian) commented [Mar 28, 2026](https://github.com/openai/parameter-golf/pull/1006#issuecomment-4148053704)
+[immartian](https://github.com/immartian)
+[Mar 28, 2026](https://github.com/openai/parameter-golf/pull/1006#issuecomment-4148053704)
+Great writeup, and respect for the self-funded hustle across three continents of GPU rentals.
+The pre-quantization TTT insight is valuable — running AdamW TTT on full-precision weights before GPTQ quantization makes sense since the Hessian-aware rounding can then account for the adapted weight distribution. Most TTT implementations miss this ordering.
+The JEPA auxiliary signal is an interesting choice at this scale. At 16MB, every parameter needs to pull weight — does the JEPA predictor head get pruned/quantized away in the final artifact, or does it stay and contribute to the 15.98MB? If pruned, the regularization benefit during training is essentially free.
+Curious: with PR [#986](https://github.com/openai/parameter-golf/pull/986) hitting 0.0830 via pure n-gram CTW, do you think a JEPA + CTW hybrid (using JEPA representations as features for the CTW prior) could push even further?
+Sorry, something went wrong.
+
+### Uh oh!
+There was an error while loading. [Please reload this page](https://github.com/openai/parameter-golf/pull/1006).
+[Learn more about bidirectional Unicode characters](https://github.co/hiddenchars)
+[Show hidden characters](https://github.com/openai/parameter-golf/pull/%7B%7B%20revealButtonHref%20%7D%7D)
+[Sign up for free](https://github.com/join?source=comment-repo)
+[Sign in to comment](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fopenai%2Fparameter-golf%2Fpull%2F1006)
+
+### Development
+Successfully merging this pull request may close these issues.
+
+### Uh oh!
+There was an error while loading. [Please reload this page](https://github.com/openai/parameter-golf/pull/1006).
+
+### Footer navigation
+
+- 
+            [Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
+
+- 
+            [Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
+
+- 
+            [Security](https://github.com/security)
+
+- 
+            [Status](https://www.githubstatus.com/)
+
+- 
+            [Community](https://github.community/)
+
+- 
+            [Docs](https://docs.github.com/)
+
+- 
+            [Contact](https://support.github.com?tags=dotcom-footer)
+
+- 
+
+
+       Manage cookies
+
+
+
+- 
+
+
+      Do not share my personal information
+
+
+
+[Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
+[Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
+[Security](https://github.com/security)
+[Status](https://www.githubstatus.com/)
+[Community](https://github.community/)
+[Docs](https://docs.github.com/)
+[Contact](https://support.github.com?tags=dotcom-footer)
